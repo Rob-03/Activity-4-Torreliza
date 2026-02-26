@@ -1,0 +1,62 @@
+.home-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.home-page h1 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 36px;
+}
+
+.concept-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.concept-section h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.concept-card {
+  background-color: #f5f5f5;
+  border-left: 4px solid #4CAF50;
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.concept-card h3 {
+  color: #4CAF50;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.concept-card p {
+  color: #666;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+.concept-card code {
+  background-color: #e0e0e0;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  color: #d84315;
+}
+
+.concept-card ul {
+  margin: 10px 0;
+  padding-left: 20px;
+  color: #666;
+}
+
+.concept-card li {
+  margin: 8px 0;
+  line-height: 1.6;
+}
